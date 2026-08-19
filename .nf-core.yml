@@ -1,0 +1,23 @@
+repository_type: pipeline
+
+nf_core_version: 4.1.0
+
+lint:
+  files_exist:
+    - conf/igenomes.config
+    - conf/igenomes_ignored.config
+
+template:
+  org: nf-core
+  name: biodivsubmit
+  description: Creates submission files to biodiversity databases from the output
+    of e.g. nf-core/ampliseq.
+  author: Daniel Lundin
+  version: 1.0.0dev
+  force: true
+  outdir: .
+  skip_features:
+    - igenomes
+    - fastqc
+    - gpu
+  is_nfcore: true
